@@ -18,15 +18,6 @@
     setTimeout(lift, 3200);
   }
 
-  /* ---- Build the email button link in JS so it cannot be rewritten ---- */
-  document.querySelectorAll("a[data-gmail]").forEach(function (a) {
-    var to = a.getAttribute("data-user") + "@" + a.getAttribute("data-domain");
-    a.href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(to) +
-             "&su=" + (a.getAttribute("data-su") || "") +
-             "&body=" + (a.getAttribute("data-body") || "");
-    a.target = "_blank";
-    a.rel = "noopener";
-  });
 
   /* ---- Nav ---- */
   var nav = document.getElementById("nav");
